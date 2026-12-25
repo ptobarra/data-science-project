@@ -1,7 +1,7 @@
 [project]
 name = "data-science-project"
 version = "0.1.0"
-description = "Add your description here"
+description = "End-to-end machine learning pipeline with MLflow and Flask"
 readme = "README.md"
 authors = [
     { name = "ptobarra", email = "12190195+ptobarra@users.noreply.github.com" }
@@ -23,9 +23,6 @@ dependencies = [
     "tqdm>=4.70.2",
     "types-pyyaml>=6.0.12.20261223",
 ]
-
-[project.scripts]
-data-science-project = "data_science_project:main"
 
 [build-system]
 requires = ["uv_build>=0.13.10,<0.14.0"]
